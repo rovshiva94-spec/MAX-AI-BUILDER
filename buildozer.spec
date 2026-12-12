@@ -22,6 +22,7 @@ android.ndk = 27b
 android.archs = arm64-v8a
 
 android.build_tools_version = 35.0.0
+android.skip_update = True
 [buildozer]
 
 log_level = 2
